@@ -29,7 +29,7 @@ const heroConfigurations = [
   {
     title: "Foundation",
     description: "Le scientifique Isaac Asimov imagine un futur où un empire galactique s'effondre et une mission pour préserver la connaissance humaine commence.",
-    backdrop: "https://image.tmdb.org/t/p/original/3cqQe5bYjW8qJN9l5hPzRbVqLhG.jpg"
+    backdrop: "https://thumb.canalplus.pro/http/unsafe/%7BresolutionXY%7D/smart/creativemedia-image.canalplus.pro/content/0001/52/3be8a8c33edc05483ffb1383fc54b167a4085b9a.jpeg"
   }
 ];
 
