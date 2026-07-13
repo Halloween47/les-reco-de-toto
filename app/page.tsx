@@ -390,7 +390,7 @@ export default function Home() {
       <footer className="border-t border-zinc-800 py-8 text-center text-zinc-500 text-sm">
         <p>© 2026 Les Reco de Toto & JC — Tous droits réservés</p>
         <p className="mt-2 text-xs">Affiches fournies par TMDB © 2024</p>
-      </footer>
+      </footer> 
     </div> 
   );
 }
