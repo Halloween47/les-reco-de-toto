@@ -376,9 +376,9 @@ export default function Home() {
                     <button onClick={() => removeMovieJC(movie.id)} className="mt-1 text-[10px] text-red-500 hover:text-red-400">
                       ✕ Retirer
                     </button>
-                  </div>
+                  </div> 
                 </div>
-              ))}
+              ))} 
             </div>
           )}
         </div>
