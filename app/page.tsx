@@ -375,7 +375,7 @@ export default function Home() {
                     <p className="text-[10px] text-zinc-400">{movie.year}</p>
                     <button onClick={() => removeMovieJC(movie.id)} className="mt-1 text-[10px] text-red-500 hover:text-red-400">
                       ✕ Retirer
-                    </button>
+                    </button> 
                   </div> 
                 </div>
               ))} 
