@@ -391,6 +391,6 @@ export default function Home() {
         <p>© 2026 Les Reco de Toto & JC — Tous droits réservés</p>
         <p className="mt-2 text-xs">Affiches fournies par TMDB © 2024</p>
       </footer>
-    </div>
+    </div> 
   );
 }
